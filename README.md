@@ -167,6 +167,7 @@ Foundational and frequently-cited work.
 ## Courses & Learning
 
 - [Brady Neal — Introduction to Causal Inference](https://www.bradyneal.com/causal-inference-course) — Free, comprehensive video course.
+- [Digital Scholar — Campaign reporting and randomized ad holdouts](https://gist.github.com/rrishijain/53d013d4b63054917c99bab8be0f15b4) — A free worksheet and Python example comparing attributed registrations with estimated lift from a fictional randomized holdout.
 - [Lifesight Academy](https://lifesight.io) — Vendor-neutral education on measurement maturity, MMM, and incrementality. *(Maintainer of this list.)*
 - [Recast blog & resources](https://getrecast.com/blog/) — Deep technical writing on Bayesian MMM.
 - [Haus resources](https://haus.io) — Practical material on geo experimentation.
